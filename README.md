@@ -1,6 +1,6 @@
 # Hi there, **I'm Mario**! 👋
 
-![Banner Image](https://socialify.git.ci/mariotis14/mariotis14/image?description=Junior%20Software%20Engineer%20%7C%20Backend%20Developer%20%40%20MasOrange&font=Inter&name=1&owner=1&pattern=Circuit%20Board&theme=Dark)
+![mariotiscar](https://socialify.git.ci/mariotiscar/mariotiscar/image?custom_language=Python&font=Source+Code+Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Circuit+Board&pulls=1&stargazers=1&theme=Light)
 
 ## About Me 🚀
 
