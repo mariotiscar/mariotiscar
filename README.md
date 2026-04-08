@@ -27,7 +27,7 @@ Beyond writing code, I am a firm believer in **Context Engineering** and I'm cur
 
 ## Get in Touch 📬
 
-If you want to discuss about SWE, AI or even some cooking-related stuff, contact with me!!
+If you want to discuss about SW Development, AI or even some cooking-related stuff, contact with me!!
 
 - **LinkedIn**: [mariotis14](https://www.linkedin.com/in/mariotis14/)
 - **Twitter**: [@mariotisss_14](https://x.com/mariotisss_14)
